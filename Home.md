@@ -1,6 +1,6 @@
 Welcome to the multi-web-audio-sequencer wiki!
 
-### Useful links
+## Useful links
 
 https://docs.docker.com/install/linux/linux-postinstall/
 
@@ -11,4 +11,8 @@ http://lab.ejci.net/favico.js/
 https://freesound.org/docs/api/
 
 https://github.com/g-roma/freesound.js
+
+### testing
+
+https://jasmine.github.io/setup/nodejs.html
 
